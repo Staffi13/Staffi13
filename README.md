@@ -4,7 +4,7 @@
 
 Merhaba, ben Staffi. GitHub’da **Staffi13** adını kullanıyorum. Masaüstü ve mobil uygulamalar, oyun teknolojileri ve otomasyon sistemleri geliştiriyorum. Kurduğum Norsia markasıyla bilgisayar ve telefon arasında çalışan araçlar tasarlıyorum.
 
-[Web sitem](https://staffi13.github.io/) · [Hakkımda](https://staffi13.github.io/staffi-aleria/) · [Projelerim](https://staffi13.github.io/projects/) · [GitHub](https://github.com/Staffi13)
+[Norsia](https://norsia.pages.dev/) · [Hakkımda](https://norsia.pages.dev/staffi-aleria/) · [Projelerim](https://norsia.pages.dev/projects/) · [GitHub Pages portföyü](https://staffi13.github.io/)
 
 ## Norsia.GG
 
@@ -42,6 +42,11 @@ Sonraki açılışlarda telefonun eşleşen bilgisayara yeniden bağlanır. Nors
 
 Discord sunucuları için geliştirdiğim bot projesi. Kaynak kodu ve kurulum bağlantısı herkese açık değil. [Proje hakkında](https://staffi13.github.io/projects/discord-bot/)
 
+## Diğer çalışmalarım
+
+- [Discord Bot](https://norsia.pages.dev/projects/discord-bot/) — Discord sunucuları için otomasyon projem. Kurulum ve kaynak kodu herkese açık değil.
+- [Portföyün kaynak kodu](https://github.com/Staffi13/Staffi13.github.io) — Astro ile hazırladığım Türkçe ve İngilizce ana sayfalar, proje ayrıntıları ve site haritası.
+
 ## Kullandığım teknolojiler
 
 - **Windows** · Python ve pywebview
@@ -49,7 +54,7 @@ Discord sunucuları için geliştirdiğim bot projesi. Kaynak kodu ve kurulum ba
 - **Arayüz** · React, TypeScript ve Tailwind CSS
 - **Portföy** · Astro ve Lucide
 
-[GitHub çalışmalarım](https://github.com/Staffi13?tab=repositories) · [Norsia.GG sürümleri](https://github.com/Staffi13/Norsia-GG/releases) · [İletişim](https://staffi13.github.io/contact/)
+[GitHub çalışmalarım](https://github.com/Staffi13?tab=repositories) · [Norsia.GG sürümleri](https://github.com/Staffi13/Norsia-GG/releases) · [İletişim](https://norsia.pages.dev/contact/)
 
 ---
 
