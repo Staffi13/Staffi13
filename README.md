@@ -4,7 +4,7 @@
 
 Merhaba, ben Staffi. GitHub’da **Staffi13** adını kullanıyorum. Masaüstü ve mobil uygulamalar, oyun teknolojileri ve otomasyon sistemleri geliştiriyorum. Kurduğum Norsia markasıyla bilgisayar ve telefon arasında çalışan araçlar tasarlıyorum.
 
-[Norsia](https://norsia.pages.dev/) · [Hakkımda](https://norsia.pages.dev/staffi-aleria/) · [Projelerim](https://norsia.pages.dev/projects/) · [GitHub Pages portföyü](https://staffi13.github.io/)
+[YouTube · @staffi474](https://www.youtube.com/@staffi474) · [Norsia](https://norsia.pages.dev/) · [Hakkımda](https://norsia.pages.dev/staffi-aleria/) · [Projelerim](https://norsia.pages.dev/projects/) · [GitHub Pages portföyü](https://staffi13.github.io/)
 
 ## In English
 
