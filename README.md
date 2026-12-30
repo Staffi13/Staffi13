@@ -6,6 +6,12 @@ Merhaba, ben Staffi. GitHub’da **Staffi13** adını kullanıyorum. Masaüstü 
 
 [Norsia](https://norsia.pages.dev/) · [Hakkımda](https://norsia.pages.dev/staffi-aleria/) · [Projelerim](https://norsia.pages.dev/projects/) · [GitHub Pages portföyü](https://staffi13.github.io/)
 
+## In English
+
+I’m [Staffi Aleria](https://norsia.pages.dev/en/staffi-aleria/), a software developer building desktop and mobile tools under [Norsia](https://norsia.pages.dev/en/norsia/). My League of Legends companion pairs a Windows client with an Android phone. I also work on a separate Discord automation project.
+
+[Explore my projects](https://norsia.pages.dev/en/projects/) · [Norsia.GG setup and match tracker](https://norsia.pages.dev/en/projects/norsia-gg/) · [Discord Bot](https://norsia.pages.dev/en/projects/discord-bot/)
+
 ## Norsia.GG
 
 ![Norsia.GG — League of Legends maç kontrolü cebinde](./norsia.png)
