@@ -1,6 +1,16 @@
+# Staffi Aleria
+
+**Founder of Norsia · Software Developer**
+
+Merhaba, ben Staffi. GitHub’da **Staffi13** adını kullanıyorum. Masaüstü ve mobil uygulamalar, oyun teknolojileri ve otomasyon sistemleri geliştiriyorum. Kurduğum Norsia markasıyla bilgisayar ve telefon arasında çalışan araçlar tasarlıyorum.
+
+[Web sitem](https://staffi13.github.io/) · [Hakkımda](https://staffi13.github.io/staffi-aleria/) · [Projelerim](https://staffi13.github.io/projects/) · [GitHub](https://github.com/Staffi13)
+
+## Norsia.GG
+
 ![Norsia.GG — League of Legends maç kontrolü cebinde](./norsia.png)
 
-Merhaba, ben **Staffi13**. League of Legends için **[Norsia.GG](https://github.com/Staffi13/Norsia-GG)**’yi geliştiriyorum. Maç bulunduğunda bilgisayarının başında olmasan bile telefonundan kabul edebilir, şampiyon seçimine oradan devam edebilirsin.
+League of Legends’da sıra beklerken bilgisayarının başından kalktığında maç bildirimini kaçırma. [Norsia.GG](https://github.com/Staffi13/Norsia-GG) ile maçı telefonundan kabul edebilir, şampiyon seçimine aynı ekrandan devam edebilirsin.
 
 <p align="center">
   <a href="https://github.com/Staffi13/Norsia-GG/releases/latest/download/Norsia.GG.exe"><img src="./windows.png" width="43%" alt="Windows için Norsia.GG indir (EXE)"></a>
@@ -9,7 +19,7 @@ Merhaba, ben **Staffi13**. League of Legends için **[Norsia.GG](https://github.
 </p>
 <p align="center"><a href="https://github.com/Staffi13/Norsia-GG/releases/latest">Son sürüm</a>　·　<a href="https://github.com/Staffi13/Norsia-GG/issues">Hata bildir veya fikir paylaş</a></p>
 
-## 🎮 Maçtan önce, maçta ve sonrasında
+### Maçtan önce, maçta ve sonrasında
 
 | | Norsia.GG ile neler yapabilirsin? |
 | :--- | :--- |
@@ -18,7 +28,7 @@ Merhaba, ben **Staffi13**. League of Legends için **[Norsia.GG](https://github.
 | 📊 **Performans** | Son maçlarını aç, KDA ve dakika başına minyon sayını karşılaştır. Takım kadrolarını ve eşyaları tek kartta gör. |
 | 🎬 **Ücretsiz klipler** | Skor ve ölüm anlarını kaydet. Kliplerini uygulamada izle, kapladıkları alanı gör ve istediğinde temizle. |
 
-## 🔗 Telefonunu bir kez eşleştir
+### Telefonunu bir kez eşleştir
 
 1. Windows’ta Norsia.GG’yi aç ve League of Legends istemcisinde oturum aç.
 2. Bilgisayarını ve Android telefonunu aynı yerel ağa bağla. Bilgisayarın Ethernet kullanabilir.
@@ -27,6 +37,19 @@ Merhaba, ben **Staffi13**. League of Legends için **[Norsia.GG](https://github.
 Sonraki açılışlarda telefonun eşleşen bilgisayara yeniden bağlanır. Norsia açık Riot oturumunu kullanır ve Riot şifreni istemez.
 
 > **İpucu** · Yeni kurulumda video kaydı kapalıdır. **Klipler → Otomatik kayıt** seçeneğini açıp beş saniyelik bir test klibiyle başlayabilirsin.
+
+## Discord Bot
+
+Discord sunucuları için geliştirdiğim bot projesi. Kaynak kodu ve kurulum bağlantısı herkese açık değil. [Proje hakkında](https://staffi13.github.io/projects/discord-bot/)
+
+## Kullandığım teknolojiler
+
+- **Windows** · Python ve pywebview
+- **Android** · Java
+- **Arayüz** · React, TypeScript ve Tailwind CSS
+- **Portföy** · Astro ve Lucide
+
+[GitHub çalışmalarım](https://github.com/Staffi13?tab=repositories) · [Norsia.GG sürümleri](https://github.com/Staffi13/Norsia-GG/releases) · [İletişim](https://staffi13.github.io/contact/)
 
 ---
 
