@@ -12,6 +12,13 @@ I’m [Staffi Aleria](https://norsia.pages.dev/en/staffi-aleria/), a software de
 
 [Explore my projects](https://norsia.pages.dev/en/projects/) · [Norsia.GG setup and match tracker](https://norsia.pages.dev/en/projects/norsia-gg/) · [Discord Bot](https://norsia.pages.dev/en/projects/discord-bot/)
 
+## Teknik yazılar · Engineering articles
+
+- [Building Norsia.GG](https://github.com/Staffi13/Staffi13/blob/main/articles/building-norsia-gg.md) — How to tell whether a QR scan actually paired two devices.
+- [Developing a Discord Automation Bot](https://github.com/Staffi13/Staffi13/blob/main/articles/discord-automation.md) — Five local tests for a bot that should reply only once.
+- [How I Achieved 100/100 Lighthouse Scores](https://github.com/Staffi13/Staffi13/blob/main/articles/lighthouse.md) — What six lab runs revealed about blocking time.
+- [Building a Bilingual Developer Portfolio](https://github.com/Staffi13/Staffi13/blob/main/articles/bilingual-portfolio.md) — Keeping a reader on the same page across seven Turkish and English route pairs.
+
 ## Norsia.GG
 
 ![Norsia.GG — League of Legends maç kontrolü cebinde](./norsia.png)
